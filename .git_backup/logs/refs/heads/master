@@ -1,0 +1,17 @@
+0000000000000000000000000000000000000000 a0633bc756a8d1aba24470a8c0fa13ec11261fa6 putzjuau <joaovictorfaisca@gmail.com> 1764157768 -0300	commit (initial): feat: first commit
+a0633bc756a8d1aba24470a8c0fa13ec11261fa6 428caeb985d19f8385d20e388c27d5be61995362 putzjuau <joaovictorfaisca@gmail.com> 1764157785 -0300	commit: feat: create entities
+428caeb985d19f8385d20e388c27d5be61995362 984c1fc7bca51b233ff279722e0c77d4cc05deff putzjuau <joaovictorfaisca@gmail.com> 1764158066 -0300	commit: feat: add repositories
+984c1fc7bca51b233ff279722e0c77d4cc05deff 9cc351b9b567dc150b111f436762f86c1c22b438 putzjuau <joaovictorfaisca@gmail.com> 1764253655 -0300	commit: feat: add migrations
+9cc351b9b567dc150b111f436762f86c1c22b438 1eed5a4c5ff62120b3df235894d497321343c156 putzjuau <joaovictorfaisca@gmail.com> 1764253760 -0300	commit: feat: create event endpoint and add logic
+1eed5a4c5ff62120b3df235894d497321343c156 66fded7cfcd45876c216897ae02027a48d307e21 putzjuau <joaovictorfaisca@gmail.com> 1764253811 -0300	commit: feat: create coupon endpoint and add logic
+66fded7cfcd45876c216897ae02027a48d307e21 4103546963963841e05cf0a6891266b93713dc03 putzjuau <joaovictorfaisca@gmail.com> 1764253861 -0300	commit: feat: create adress endpoint and add logic
+4103546963963841e05cf0a6891266b93713dc03 d9f982c0b5de407eea06cfb7189b86c10a8892d0 putzjuau <joaovictorfaisca@gmail.com> 1764254058 -0300	commit: feat: create coupon class and repository
+d9f982c0b5de407eea06cfb7189b86c10a8892d0 6848a51dfb8ab9208d5e27b5949aa733fe2b3d75 putzjuau <joaovictorfaisca@gmail.com> 1764254217 -0300	commit: feat(event): add Event entity and EventAddressProjection
+6848a51dfb8ab9208d5e27b5949aa733fe2b3d75 e6fa6d3d7a7e50b21eda3bfb29483b4334cf5dfa putzjuau <joaovictorfaisca@gmail.com> 1764254228 -0300	commit: feat(event): add EventDetailsDTO and EventResponseDTO
+e6fa6d3d7a7e50b21eda3bfb29483b4334cf5dfa 833649bce24ed55c4c2c90081832c9e7c251254a putzjuau <joaovictorfaisca@gmail.com> 1764254245 -0300	commit: feat(event): add EventRepository with custom query support
+833649bce24ed55c4c2c90081832c9e7c251254a 5a60561ca0e9ada852862d9eb421bf2aa3d71107 putzjuau <joaovictorfaisca@gmail.com> 1764254253 -0300	commit: feat(event): add EventController with CRUD endpoints
+5a60561ca0e9ada852862d9eb421bf2aa3d71107 44b464cad4066770cac7e02865fb04d9d99d18cf putzjuau <joaovictorfaisca@gmail.com> 1764254276 -0300	commit: chore: apply minor fixes, formatting and cleanup
+44b464cad4066770cac7e02865fb04d9d99d18cf 44b464cad4066770cac7e02865fb04d9d99d18cf putzjuau <joaovictorfaisca@gmail.com> 1764263110 -0300	Branch: renamed refs/heads/master to refs/heads/master
+44b464cad4066770cac7e02865fb04d9d99d18cf 9f9d4b1ab8a55d0dfc72c8c5f67866f9eb542b53 putzjuau <joaovictorfaisca@gmail.com> 1764329962 -0300	commit: chore: apply minor fixes, formatting and cleanup
+9f9d4b1ab8a55d0dfc72c8c5f67866f9eb542b53 7eb324946088835e856deb240713eacaf95daa85 putzjuau <joaovictorfaisca@gmail.com> 1764330052 -0300	commit: chore
+7eb324946088835e856deb240713eacaf95daa85 c026de537a2fe69b4f4f8c1ccc7663b0c6741912 putzjuau <joaovictorfaisca@gmail.com> 1764330246 -0300	commit: Remove application.properties do versionamento
